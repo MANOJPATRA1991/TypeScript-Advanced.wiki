@@ -1,10 +1,5 @@
+**this** is completely dynamic and varies on how we want to invoke a function
 ```
-/**
- * UNDERSTANDING THE THIS KEYWORD
- */
-
-// 'this' is completely dynamic and varies on how we want to invoke a function
-
 // Function
 function myFunction() {
     console.log('Function:::', this); -> "this" refers to Window object
